@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -20,8 +23,8 @@ jobs:
         with:
           colors: dark-dimmed
           custom-title: GitHub Statistics
-          animated-language-chart: true
+          hide-keys: joined, mostStarred, mostForked, followers, following, private
           max-languages: 8
-          image-file: images/userstats.svg
+          animated-language-chart: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
