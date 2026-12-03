@@ -8,8 +8,6 @@
 
 ---
 
-### Tech Stack
-
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -27,7 +25,6 @@
 
 </div>
 
-### GitHub Stats
 
 <div align="center">
 
@@ -35,7 +32,6 @@
 
 </div>
 
-### Contribution Snake
 
 <div align="center">
 
