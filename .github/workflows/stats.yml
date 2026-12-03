@@ -18,11 +18,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate compact contribution statistics
+      - name: Generate compact repository and contribution stats
         uses: cicirello/user-statistician@v1
         with:
           colors: dark-dimmed
-          custom-title: GitHub Activity
-          hide-keys: general, languages, repositories
+          custom-title: GitHub Stats
+          hide-keys: general, languages
+          include-title: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
