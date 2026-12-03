@@ -18,13 +18,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate statistics SVG
+      - name: Generate compact contribution statistics
         uses: cicirello/user-statistician@v1
         with:
           colors: dark-dimmed
-          custom-title: GitHub Statistics
-          hide-keys: joined, mostStarred, mostForked, followers, following, private
-          max-languages: 8
-          animated-language-chart: true
+          custom-title: GitHub Activity
+          hide-keys: general, languages, repositories
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
