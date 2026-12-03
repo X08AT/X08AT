@@ -17,13 +17,18 @@
 
 <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,git,github,aws&theme=dark" />
 
+<br/><br/>
+
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Poetry](https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white)
+
 </div>
 
-### 📊 GitHub Statistics
+### 📊 GitHub Activity
 
 <div align="center">
 
-<img src="./images/userstats.svg" alt="GitHub statistics for X08AT" width="100%" />
+<img src="./images/userstats.svg" alt="GitHub contribution statistics" width="75%" />
 
 </div>
 
