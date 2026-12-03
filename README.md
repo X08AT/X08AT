@@ -1,13 +1,8 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Artem+Turchyn;Python+Backend+Developer;Django+%7C+FastAPI+%7C+PostgreSQL" />
 
-<br/>
-
-Building backend applications with Python.
-
-<br/>
+<p>Building backend applications with Python.</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-X08AT-181717?style=flat-square&logo=github)](https://github.com/X08AT)
 [![Python](https://img.shields.io/badge/Python-Developer-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
@@ -16,29 +11,27 @@ Building backend applications with Python.
 
 ---
 
-### ⚙️ Technologies
+### ⚙️ Tech Stack
 
 <div align="center">
-  
+
 <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,git,github,aws&theme=dark" />
 
 </div>
 
-### 📈 GitHub Analytics
+### 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=X08AT&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=X08AT&layout=compact&theme=github_dark&hide_border=true" />
+<img src="./images/userstats.svg" alt="GitHub statistics for X08AT" width="100%" />
 
 </div>
 
-### 🐍 Contribution Graph
+### 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/X08AT/X08AT/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+<img src="https://raw.githubusercontent.com/X08AT/X08AT/output/github-snake-dark.svg" alt="GitHub contribution snake" width="100%" />
 
 </div>
 
