@@ -33,11 +33,14 @@
 
 ### 🐍 Contribution Snake
 
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/X08AT/X08AT/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/X08AT/X08AT/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/X08AT/X08AT/output/github-snake.svg" width="100%">
+  </picture>
+</p>
 
 ---
 
